@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#b3248f">
+<title>Ada sesuatu untukmu</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='4' y='13' width='24' height='16' rx='2' fill='%23c79be0'/><rect x='14' y='9' width='4' height='20' fill='%23e8c274'/><rect x='2' y='9' width='28' height='6' rx='2' fill='%23dcb8ee'/></svg>">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<canvas id="panggung" aria-hidden="true"></canvas>
+<button id="musik" type="button" hidden aria-pressed="true">Musik: nyala</button>
+<main id="layar" aria-live="polite"></main>
+<form id="gerbang">
+  <div class="hadiah" aria-hidden="true">🎁</div>
+  <h1>Ada sesuatu <em>untukmu</em></h1>
+  <label for="kode">Kode masuk: tanggal lahirmu, 8 angka</label>
+  <input id="kode" inputmode="numeric" autocomplete="off" required>
+  <button>Buka kejutannya ✨</button>
+  <p id="pesan" role="status"></p>
+</form>
+<section id="surat" hidden aria-label="Surat"><article></article></section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
